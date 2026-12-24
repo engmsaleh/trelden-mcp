@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.trelden/trelden-plant-design",
+  "title": "Trelden Plant Design",
+  "description": "Sketch process flows, balance streams and estimate pipe sizes, rack layouts and quantities.",
+  "version": "0.1.0",
+  "websiteUrl": "https://trelden.com/tools",
+  "repository": {
+    "url": "https://github.com/engmsaleh/trelden-mcp",
+    "source": "github",
+    "subfolder": "design"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://trelden.com/mcp/design"
+    }
+  ]
+}

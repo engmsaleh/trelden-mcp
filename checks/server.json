@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.trelden/trelden-plant-checks",
+  "title": "Trelden Plant Checks",
+  "description": "Inspect PCF piping exports, check line lists and compare P&ID registers with model exports.",
+  "version": "0.1.0",
+  "websiteUrl": "https://trelden.com/tools",
+  "repository": {
+    "url": "https://github.com/engmsaleh/trelden-mcp",
+    "source": "github",
+    "subfolder": "checks"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://trelden.com/mcp"
+    }
+  ]
+}
