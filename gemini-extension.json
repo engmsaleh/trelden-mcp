@@ -1,0 +1,13 @@
+{
+  "name": "trelden-mcp",
+  "version": "0.1.0",
+  "description": "Check PCF exports, line lists and P&ID registers. Draft process flows and estimate pipe sizes and quantities.",
+  "mcpServers": {
+    "trelden-plant-checks": {
+      "httpUrl": "https://trelden.com/mcp"
+    },
+    "trelden-plant-design": {
+      "httpUrl": "https://trelden.com/mcp/design"
+    }
+  }
+}

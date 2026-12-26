@@ -13,6 +13,18 @@ In a client that supports remote MCP, add a server, choose Streamable HTTP, past
 
 Ask the client to list tools. For Checks you should see `inspect_pcf`, `check_line_list` and `check_pid_register`. For Design you should see `generate_pfd`, `balance_streams`, `size_pipe`, `layout_pipe_rack`, `design_equipment`, `pipe_takeoff` and `find_engineering_rules`.
 
+## Gemini CLI
+
+Install both hosted servers together with a current version of Gemini CLI.
+
+```sh
+gemini extensions install https://github.com/engmsaleh/trelden-mcp
+```
+
+Review the two URLs before confirming. Restart Gemini CLI and run `/mcp` to see the tools.
+Skip this step if you already added both servers manually. The extension configures the two remote connections. It includes no executable, credentials, prompts or automatic consent.
+Use approved nonconfidential inputs only. Review [how Trelden handles inputs](https://trelden.com/privacy#checks) before calling a tool.
+
 ## Try a synthetic example
 
 - Checks — “Create a fictional line list with two rows sharing a line number. Show me the rows and ask before checking the list. Explain any findings and skipped checks.”
