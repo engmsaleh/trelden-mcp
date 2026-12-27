@@ -8,6 +8,7 @@
   },
   "homepage": "https://trelden.com/plugins",
   "repository": "https://github.com/engmsaleh/trelden-mcp",
+  "license": "MIT",
   "logo": "assets/logo.png",
   "keywords": ["mcp", "piping", "pcf", "p-and-id", "process-design"]
 }
