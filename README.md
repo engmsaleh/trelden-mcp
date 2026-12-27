@@ -25,6 +25,29 @@ Review the two URLs before confirming. Restart Gemini CLI and run `/mcp` to see 
 Skip this step if you already added both servers manually. The extension configures the two remote connections. It includes no executable, credentials, prompts or automatic consent.
 Use approved nonconfidential inputs only. Review [how Trelden handles inputs](https://trelden.com/privacy#checks) before calling a tool.
 
+### Qwen Code
+
+Qwen Code installs the same extension.
+
+```sh
+qwen extensions install https://github.com/engmsaleh/trelden-mcp
+```
+
+The manifest uses `httpUrl` on purpose. Gemini CLI's validator suggests `url` with `type`, but Qwen Code 0.32.0 reads that form as SSE and cannot connect.
+
+## Cursor and VS Code
+
+Use the install buttons on [trelden.com/plugins](https://trelden.com/plugins). Cursor is now called Grok Build. This repository is also a plugin for it, defined by [mcp.json](mcp.json) and [.cursor-plugin/plugin.json](.cursor-plugin/plugin.json).
+
+## Other clients
+
+| Client | Where to add the servers | Remote entry |
+| --- | --- | --- |
+| Devin Desktop (formerly Windsurf) | `~/.config/devin/mcp_config.json`, under `mcpServers` | `{ "url": "…", "transport": "http" }` |
+| Cline | `cline_mcp_settings.json`, under `mcpServers` ([full steps](llms-install.md)) | `{ "type": "streamableHttp", "url": "…" }` |
+| Zed | `settings.json`, under `context_servers` | `{ "url": "…" }` |
+| Mistral Vibe (formerly Le Chat) | Connectors, Add Connector, Custom MCP Connector | Name and URL |
+
 ## Try a synthetic example
 
 - Checks — “Create a fictional line list with two rows sharing a line number. Show me the rows and ask before checking the list. Explain any findings and skipped checks.”

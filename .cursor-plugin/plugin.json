@@ -1,0 +1,13 @@
+{
+  "name": "trelden-plant",
+  "version": "0.1.0",
+  "description": "Check PCF exports, line lists and P&ID registers. Draft process flows and estimate pipe sizes and quantities.",
+  "author": {
+    "name": "Trelden",
+    "email": "hello@trelden.com"
+  },
+  "homepage": "https://trelden.com/plugins",
+  "repository": "https://github.com/engmsaleh/trelden-mcp",
+  "logo": "assets/logo.png",
+  "keywords": ["mcp", "piping", "pcf", "p-and-id", "process-design"]
+}
