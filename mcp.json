@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "trelden-plant-checks": {
+      "url": "https://trelden.com/mcp"
+    },
+    "trelden-plant-design": {
+      "url": "https://trelden.com/mcp/design"
+    }
+  }
+}
