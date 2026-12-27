@@ -61,4 +61,4 @@ These are preliminary engineering aids. A qualified engineer must check results,
 
 [Browser tools](https://trelden.com/tools) · [Privacy](https://trelden.com/privacy) · [Terms](https://trelden.com/terms) · [Contact](mailto:hello@trelden.com)
 
-Copyright © 2026 Trelden. All rights reserved. Proprietary.
+Copyright © 2026 Trelden. The manifests and documentation in this repository are released under the [MIT License](LICENSE). The licence does not cover the Trelden name or the logo in `assets/`. The hosted servers are proprietary and governed by the [Terms](https://trelden.com/terms).
