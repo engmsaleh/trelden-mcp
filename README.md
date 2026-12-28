@@ -1,5 +1,7 @@
 # Trelden Plant MCP servers
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-engmsaleh-trelden-mcp-92622718/badge.svg)](https://www.tensorblock.co/mcp/servers/github-engmsaleh-trelden-mcp-92622718)
+
 Connect your MCP client to either of these free, hosted engineering tools. Both support Streamable HTTP without a Trelden account, API key or desktop installation.
 
 | Server | Remote URL | What it does |
